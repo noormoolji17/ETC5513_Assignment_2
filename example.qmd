@@ -7,10 +7,9 @@ editor: visual
 
 ### Introduction
 
-This is a simple Quarto document created for ETC5513 Assignment 2.
+This is a simple Quarto document created for ETC5513 Assignment 2 which has been modified on test branch.
 
 It uses the built-in `cars` dataset which contains data on car speed & stopping distance.
-
 
 ### Summary Statistics
 
